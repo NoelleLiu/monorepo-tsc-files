@@ -1,0 +1,30 @@
+{
+  "name": "@nibfe/scoped-tsc-files",
+  "version": "1.0.1-alpha.10",
+  "description": "A tsc-files-like tool for monorepos that finds the closest tsconfig.json for each file.",
+  "main": "cli.js",
+  "bin": {
+    "scoped-tsc-files": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo success",
+    "lint": "echo success",
+    "build": "echo success"
+  },
+  "keywords": [
+    "typescript",
+    "monorepo",
+    "tsc",
+    "check",
+    "tsc-files"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=3.0.0 <6.0.0"
+  }
+}
